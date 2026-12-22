@@ -5,11 +5,6 @@
 - **Board:** https://procyoncreative.atlassian.net/jira/software/c/projects/GMCP/boards
 - **REST API base:** https://procyoncreative.atlassian.net/rest/api/3
 
-## MCP Server
-- **Server:** `procyon_atlassian` (Streamable HTTP) — registered in `.mcp.json`
-- **URL:** https://mcp.atlassian.com/v1/mcp
-- Tools are available once the project MCP config is loaded and authenticated in the client.
-
 ## Auth
 - **Email:** `nick.galvez@procyoncreative.com` (set as the `JIRA_EMAIL` repo secret)
 - **API token:** generate at https://id.atlassian.com/manage-profile/security/api-tokens
